@@ -13,3 +13,7 @@ After the payload ran, I had a reverse shell session and could see exactly what 
 
 ## How this helps in a SOC role
 This is why SOC teams treat a single phishing click as a serious incident.
+
+## Screenshots from my LinkedIn post
+
+Original LinkedIn post with full screenshots: https://www.linkedin.com/feed/update/urn:li:activity:7283957600197435396/

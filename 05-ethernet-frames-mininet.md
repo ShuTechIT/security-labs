@@ -13,3 +13,7 @@ I captured frames between hosts and read the headers field by field instead of j
 
 ## How this helps in a SOC role
 Strong networking basics make every SOC alert faster to understand.
+
+## Screenshots from my LinkedIn post
+
+![Lab screenshot](https://media.licdn.com/dms/image/v2/D4E22AQEv1bHNmfLpEQ/feedshare-shrink_800/feedshare-shrink_800/0/1733071079575?e=1799884800&v=beta&t=_baWwihTdgtzTtgJZxGeK-MJoImSgwfzjnEvVTTzw9c)

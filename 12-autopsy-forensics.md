@@ -13,3 +13,7 @@ I practiced file-system forensics and chain of custody — handling evidence so 
 
 ## How this helps in a SOC role
 SOC work does not end at detection; good evidence handling protects the whole investigation.
+
+## Screenshots from my LinkedIn post
+
+Original LinkedIn post with full screenshots: https://www.linkedin.com/feed/update/urn:li:activity:7296712371660599296/

@@ -13,3 +13,7 @@ I found cross-site scripting, path traversal, and input-validation weaknesses, a
 
 ## How this helps in a SOC role
 Understanding scanner alerts helps separate real web vulnerabilities from noise.
+
+## Screenshots from my LinkedIn post
+
+Original LinkedIn post with full screenshots: https://www.linkedin.com/feed/update/urn:li:activity:7341862773779279873/

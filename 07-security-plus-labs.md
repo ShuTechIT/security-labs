@@ -13,3 +13,11 @@ Each lab was a small scenario: find the weakness, exploit or detect it, then und
 
 ## How this helps in a SOC role
 Now when I see an alert type — SQLi, XSS, brute force, malware — I know what the attack actually looks like, and I can describe it in MITRE ATT&CK language.
+
+## Screenshots from my LinkedIn post
+
+![Lab screenshot](https://media.licdn.com/dms/image/v2/D4E22AQFNkSX0f6ikeg/feedshare-shrink_160/B4EZeUFPf_HYAc-/0/1750536094176?e=1799884800&v=beta&t=pnj7WUBvSP8nD9MAp7qSXMu9U_jaI71iAoaYqdV--GY)
+
+![Lab screenshot](https://media.licdn.com/dms/image/v2/D4E22AQFE0uCH0verbA/feedshare-shrink_160/B4EZeUFPgBGcAg-/0/1750536092499?e=1799884800&v=beta&t=HkhADaVfUfKC_ytULHxpO6awK4FGhese6u1Gk_rL2_A)
+
+Original LinkedIn post with full screenshots: https://www.linkedin.com/feed/update/urn:li:activity:7342280549190844416/

@@ -13,3 +13,7 @@ I matched PIDs to live connections and checked which ports and protocols were no
 
 ## How this helps in a SOC role
 On an endpoint alert, knowing which process owns a suspicious connection is the first question.
+
+## Screenshots from my LinkedIn post
+
+![Lab screenshot](https://media.licdn.com/dms/image/v2/D4E22AQGPFfuGdKmp7Q/feedshare-shrink_800/feedshare-shrink_800/0/1731782856363?e=1799884800&v=beta&t=fSGZ6lmTf2ooHbFCJDg47cyazEg4Ivcg7-aKOpalb68)

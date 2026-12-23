@@ -13,3 +13,11 @@ I tested it by running simulated attacks with Kali Linux and Infection Monkey, t
 
 ## How this helps in a SOC role
 This is the same alert-to-investigation flow a SOC analyst uses every day. I already know how the pieces connect.
+
+## Screenshots from my LinkedIn post
+
+![Lab screenshot](https://media.licdn.com/dms/image/v2/D4E22AQGtUNvAGrZsnw/feedshare-shrink_480/B4EZmOrFXoGoAY-/0/1759035284413?e=1799884800&v=beta&t=jShmOGBdc1ARHybeXdiJVr-Gtx3BX6WSQZDOInw7Tks)
+
+![Lab screenshot](https://media.licdn.com/dms/image/v2/D4E22AQFiAlrXyZ2Pvg/feedshare-shrink_480/B4EZmOrFX2KUAY-/0/1759035284360?e=1799884800&v=beta&t=XpK3Yhkm3bbLicGj29AA3WDAJMhXhKdq11lnQT12rss)
+
+Original LinkedIn post with full screenshots: https://www.linkedin.com/feed/update/urn:li:activity:7377928736387538944/

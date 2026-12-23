@@ -13,3 +13,7 @@ I intercepted requests in Burp, tested inputs, and used SQLmap to confirm inject
 
 ## How this helps in a SOC role
 Knowing how injection works makes database and web alerts much easier to judge.
+
+## Screenshots from my LinkedIn post
+
+Original LinkedIn post with full screenshots: https://www.linkedin.com/feed/update/urn:li:activity:7284249976660975617/
